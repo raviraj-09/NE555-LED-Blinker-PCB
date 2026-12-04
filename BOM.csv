@@ -1,0 +1,10 @@
+Reference,Component,Value,Quantity,Notes
+U1,Timer IC,NE555,1,Verify exact DIP-8 or SOIC-8 package
+R1,Resistor,10 kOhm,1,Timing resistor
+R2,Resistor,68 kOhm,1,Timing resistor
+R3,Resistor,1 kOhm,1,LED current limiting
+C1,Electrolytic capacitor,10 uF,1,Observe polarity
+C2,Ceramic capacitor,10 nF,1,Pin 5 to GND
+C3,Ceramic capacitor,100 nF,1,VCC to GND decoupling
+D1,LED,Red,1,Verify polarity and footprint
+J1,2-pin connector,+5 V and GND,1,Verify pitch and pinout
